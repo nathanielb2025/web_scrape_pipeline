@@ -1,0 +1,22 @@
+
+
+This project was originally created for my Computer Science Bachelor's capstone project here at Mines.
+
+My team was recruited by a biotech startup: LEVL Health. 
+They wanted us to create a database which would compile publicly available research on nutraceuticals (tiny natural particles) into one place. 
+My role in the project was the whole automated ingestion process.
+
+I created a fully automated pipeline to:
+Find research papers based on keywords
+Convert the messy web page data into a structured JSON file
+Upload the JSON file into our database (Knowledge Graph) 
+
+To demonstrate my pipeline, I slightly refactored the original project code I created to:
+
+1. Swapped the OpenAI api in favor of Gemini
+(I used in an LLM call to convert the messy web page text into a nice JSON file)
+
+2. Removed hardcoded dependencies 
+I removed the gemini API key from being visible in the top of the code
+Originally, our code sent our JSON file into our web-hosted knowledge graph.
+For the sake of the pipeline demonstration, I just simply save the JSON file locally.
